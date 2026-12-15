@@ -6,7 +6,10 @@ title: "Find All Groups of Farmland"
 url: "https://leetcode.com/problems/find-all-groups-of-farmland"
 difficulty: Medium
 topics:
-  -
+  - Array
+  - Depth-First Search
+  - Breadth-First Search
+  - Matrix
 
 # Solution Tracking
 status: Solved
