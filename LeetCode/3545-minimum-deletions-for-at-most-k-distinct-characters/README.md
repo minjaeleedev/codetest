@@ -6,7 +6,11 @@ title: "Minimum Deletions for At Most K Distinct Characters"
 url: "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters"
 difficulty: Easy
 topics:
-  -
+  - Hash Table
+  - String
+  - Greedy
+  - Sorting
+  - Counting
 
 # Solution Tracking
 status: Solved
