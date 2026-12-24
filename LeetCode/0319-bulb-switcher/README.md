@@ -6,7 +6,8 @@ title: "Bulb Switcher"
 url: "https://leetcode.com/problems/bulb-switcher"
 difficulty: Medium
 topics:
-  -
+  - Math
+  - Brainteaser
 
 # Solution Tracking
 status: Solved
