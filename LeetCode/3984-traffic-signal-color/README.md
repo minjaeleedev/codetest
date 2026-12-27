@@ -1,6 +1,6 @@
 ---
 platform: LeetCode  # LeetCode | Baekjoon | Kattis | Codeforces | AtCoder | HackerRank | etc.
-platform-problem-id: "3894"
+platform-problem-id: "3984"
 title: ""
 url: ""
 difficulty:   # LeetCode: Easy | Medium | Hard | Baekjoon: Bronze | Silver | Gold | Platinum | Diamond
