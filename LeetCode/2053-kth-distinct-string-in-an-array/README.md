@@ -6,7 +6,10 @@ title: "Kth Distinct String in an Array"
 url: "https://leetcode.com/problems/kth-distinct-string-in-an-array/"
 difficulty: None
 topics:
-  -
+  - Array
+  - Hash Table
+  - String
+  - Counting
 
 # Solution Tracking
 status: Solved
