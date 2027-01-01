@@ -6,7 +6,8 @@ title: "First Bad Version"
 url: "https://leetcode.com/problems/first-bad-version/"
 difficulty: Easy
 topics:
-  -
+  - Binary Search
+  - Interactive
 
 # Solution Tracking
 status: Solved
