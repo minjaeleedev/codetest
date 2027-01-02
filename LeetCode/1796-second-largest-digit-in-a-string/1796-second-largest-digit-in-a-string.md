@@ -6,7 +6,8 @@ title: "Second Largest Digit in a String"
 url: "https://leetcode.com/problems/second-largest-digit-in-a-string/"
 difficulty: None
 topics:
-  -
+  - Hash Table
+  - String
 
 # Solution Tracking
 status: Solved
